@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>cbspower-stack | Matrix Profile</title>
-  <meta name="description" content="Responsive personal site with a Matrix-inspired aesthetic and a games area.">
+  <title>cbspower-stack | Matrix Portfolio</title>
+  <meta name="description" content="Responsive personal portfolio with a Matrix-inspired aesthetic and a snake game.">
   <link rel="stylesheet" href="styles.css">
-  <script defer src="script.js"></script>
+  <script type="module" src="script.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">본문 바로가기</a>
   <header class="site-header">
     <div class="brand">
       <span class="brand-mark" aria-hidden="true">0101</span>
@@ -18,48 +18,186 @@
         <h1>cbspower-stack</h1>
       </div>
     </div>
+
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+
     <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <a href="#home">Home</a>
       <a href="#about">About</a>
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
       <a href="#games">Games</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero">
+    <section id="home" class="hero panel">
       <div class="hero-copy">
-        <p class="eyebrow">Matrix-inspired professional profile</p>
-        <h2>Building a clean, responsive personal site with a game-ready path.</h2>
+        <p class="eyebrow">Matrix-inspired portfolio</p>
+        <h2>Professional, responsive, and ready for the next loop.</h2>
         <p>
-          This first loop prepares the structure for a professional portfolio, keeps the original
-          content safe, and reserves a dedicated Games area for the snake game in the next iteration.
+          This site keeps the existing content safe, introduces a clear information hierarchy, and
+          prepares a dedicated Games area for the snake challenge with keyboard, WASD, and touch controls.
         </p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#games">Play Games</a>
+          <a class="secondary-link" href="#contact">Contact</a>
+        </div>
       </div>
-      <aside class="hero-card" aria-label="Profile placeholder">
+
+      <aside class="hero-card" aria-label="Profile reference">
         <p class="card-label">Profile reference</p>
-        <p>Neo photo use: [사람 확인 필요]</p>
-        <p>Profile details and copy: [사람 확인 필요]</p>
+        <ul class="profile-points">
+          <li>Profile photo: none</li>
+          <li>Bio details: [사람 확인 필요]</li>
+          <li>Role provided by student settings: Samsung MX Engineer</li>
+        </ul>
       </aside>
     </section>
 
-    <section id="about" class="panel">
-      <h2>About</h2>
-      <p>Placeholder for a concise professional summary, experience highlights, and contact links.</p>
+    <section id="about" class="panel section-grid">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2>Designing with restraint and clarity.</h2>
+        <p>
+          The page uses a dark Matrix-like palette, strong contrast, and compact responsive cards so
+          the professional story stays readable on desktop, tablet, and mobile.
+        </p>
+      </div>
+      <div class="info-card">
+        <h3>Focus</h3>
+        <p>Static HTML, CSS, and JavaScript only.</p>
+        <p>Existing content preserved where possible.</p>
+        <p>Unverified profile details remain marked as [사람 확인 필요].</p>
+      </div>
+    </section>
+
+    <section id="experience" class="panel">
+      <div class="section-heading">
+        <p class="eyebrow">Experience</p>
+        <h2>Confirmed role</h2>
+      </div>
+      <article class="content-card">
+        <h3>Android NFC Framework</h3>
+        <p>Role supplied in the student settings.</p>
+        <p>Specific responsibilities and achievements: [사람 확인 필요]</p>
+      </article>
     </section>
 
     <section id="projects" class="panel">
-      <h2>Projects</h2>
-      <p>Placeholder for project cards and highlight tiles. Existing content will be preserved here.</p>
+      <div class="section-heading">
+        <p class="eyebrow">Projects</p>
+        <h2>Highlighted work</h2>
+      </div>
+      <div class="card-grid">
+        <article class="content-card">
+          <h3>Portfolio system</h3>
+          <p>Responsive site architecture and layout polish.</p>
+        </article>
+        <article class="content-card">
+          <h3>Snake game</h3>
+          <p>Started in the Games area with keyboard and touch controls.</p>
+        </article>
+        <article class="content-card">
+          <h3>Other project</h3>
+          <p>[사람 확인 필요]</p>
+        </article>
+      </div>
     </section>
 
-    <section id="games" class="panel games-panel">
-      <div class="panel-heading">
-        <h2>Games</h2>
-        <p>Game area prepared for the upcoming snake game. Full gameplay is intentionally not implemented yet.</p>
+    <section id="research" class="panel">
+      <div class="section-heading">
+        <p class="eyebrow">Research</p>
+        <h2>Learning and experiments</h2>
       </div>
-      <div class="game-shell" aria-label="Game placeholder">
-        <p>Snake game scaffold will land in the next loop.</p>
+      <div class="card-grid">
+        <article class="content-card">
+          <h3>UI experiments</h3>
+          <p>Matrix-inspired motion, glow, and layout composition.</p>
+        </article>
+        <article class="content-card">
+          <h3>Game loop tuning</h3>
+          <p>Snake movement, enemy movement, and timing control.</p>
+        </article>
+        <article class="content-card">
+          <h3>Research notes</h3>
+          <p>[사람 확인 필요]</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="games" class="panel games-panel" aria-labelledby="games-title">
+      <div class="section-heading">
+        <p class="eyebrow">Games</p>
+        <h2 id="games-title">Snake game</h2>
+      </div>
+
+      <div class="games-layout" data-snake-app>
+        <div class="game-stage">
+          <div class="game-hud" aria-live="polite">
+            <div>
+              <span class="hud-label">Score</span>
+              <strong data-score>0</strong>
+            </div>
+            <div>
+              <span class="hud-label">High score</span>
+              <strong data-high-score>0</strong>
+            </div>
+            <div>
+              <span class="hud-label">Status</span>
+              <strong data-game-status>Ready</strong>
+            </div>
+          </div>
+          <p class="game-live-pill" data-live-pill>Ready to launch</p>
+
+          <canvas id="snake-canvas" width="480" height="480" aria-label="Snake game board"></canvas>
+
+          <p class="game-note">
+            Use arrow keys or WASD. Mobile buttons are below. Reverse direction is blocked and timers
+            are protected from duplication.
+          </p>
+        </div>
+
+        <div class="game-panel">
+          <div class="game-controls">
+            <button type="button" data-action="start">Start</button>
+            <button type="button" data-action="pause">Pause</button>
+            <button type="button" data-action="restart">Restart</button>
+          </div>
+
+          <div class="direction-pad" aria-label="Mobile controls">
+            <button type="button" data-direction="up" aria-label="Move up">Up</button>
+            <div class="direction-row">
+              <button type="button" data-direction="left" aria-label="Move left">Left</button>
+              <button type="button" data-direction="down" aria-label="Move down">Down</button>
+              <button type="button" data-direction="right" aria-label="Move right">Right</button>
+            </div>
+          </div>
+
+          <div class="legend-card">
+            <h3>Rules</h3>
+            <ul>
+              <li>Food grows the snake and increases score.</li>
+              <li>Walls, self-collisions, and enemy hits end the game.</li>
+              <li>Enemy spawns every 5 seconds and moves randomly.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="panel section-grid">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s connect.</h2>
+        <p>Use the details below to continue after the content is confirmed.</p>
+      </div>
+      <div class="info-card">
+        <p>Email: [사람 확인 필요]</p>
+        <p>GitHub: [사람 확인 필요]</p>
+        <p>LinkedIn: [사람 확인 필요]</p>
       </div>
     </section>
   </main>
