@@ -307,6 +307,9 @@ main {
 
 .game-stage {
   padding: 1rem;
+  position: relative;
+  overflow: hidden;
+  transform-style: preserve-3d;
 }
 
 .game-hud {
@@ -338,7 +341,12 @@ main {
     linear-gradient(135deg, rgba(77, 255, 128, 0.05), rgba(77, 255, 128, 0.02)),
     #020502;
   border: 1px solid rgba(77, 255, 128, 0.18);
-  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.4);
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.4),
+    0 20px 38px rgba(0, 0, 0, 0.4);
+  transform: perspective(1200px) rotateX(10deg) rotateY(-7deg);
+  transform-origin: center bottom;
+  filter: saturate(1.06) contrast(1.08);
 }
 
 .game-note {
@@ -354,6 +362,7 @@ main {
   background: rgba(77, 255, 128, 0.08);
   border: 1px solid rgba(77, 255, 128, 0.16);
   color: var(--accent);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
 }
 
 .games-layout.is-running .game-live-pill {
@@ -367,7 +376,8 @@ main {
   box-shadow:
     inset 0 0 0 1px rgba(0, 0, 0, 0.4),
     0 0 0 1px rgba(77, 255, 128, 0.24),
-    0 0 28px rgba(77, 255, 128, 0.14);
+    0 0 28px rgba(77, 255, 128, 0.14),
+    0 24px 48px rgba(0, 0, 0, 0.36);
 }
 
 .game-panel {
